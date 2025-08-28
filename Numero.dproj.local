@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/01/18 15:55:23.000.876,=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/04/27 17:50:02.000.472,=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/04/27 17:50:55.000.676,=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/04/27 17:56:35.000.312,C:\Users\PC\Desktop\UAGRM\UAGRM 2do semestre\Programación 1\Numeros\UFPrincipal.dfm=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2025/04/27 17:56:35.000.312,C:\Users\PC\Desktop\UAGRM\UAGRM 2do semestre\Programación 1\Numeros\UFPrincipal.pas=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/04/27 17:56:41.000.189,C:\Users\PC\Desktop\UAGRM\UAGRM 2do semestre\Programación 1\Numeros\UCNumero.pas=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/04/27 17:56:47.000.998,C:\Users\PC\Desktop\UAGRM\UAGRM 2do semestre\Programación 1\Numeros\Numero.dproj=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

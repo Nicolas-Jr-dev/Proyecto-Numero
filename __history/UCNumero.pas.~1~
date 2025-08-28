@@ -1,0 +1,72 @@
+unit UCNumero;
+
+interface
+uses SysUtils, Math;
+type
+   Numero = Class
+   Private
+     Valor: Cardinal;
+
+   Public
+     function GetValor: Cardinal;
+     function Size: byte;
+
+     procedure SetValor(v: Cardinal);
+     procedure DeletePrimero;
+     procedure AddDigit(d: Byte);
+     procedure InsertDigit(p,d: Byte);
+     procedure DeleteDigit(p: Byte);
+     Procedure DeleteDigit2(d: byte);
+     procedure ModDigit(p,d: byte);
+
+   End;
+implementation
+
+{ Numero }
+
+procedure Numero.AddDigit(d: Byte);
+begin
+
+end;
+
+procedure Numero.DeleteDigit(p: Byte);
+begin
+
+end;
+
+procedure Numero.DeleteDigit2(d: byte);
+begin
+
+end;
+
+procedure Numero.DeletePrimero;
+begin
+
+end;
+
+function Numero.GetValor: Cardinal;
+begin
+
+end;
+
+procedure Numero.InsertDigit(p, d: Byte);
+begin
+
+end;
+
+procedure Numero.ModDigit(p, d: byte);
+begin
+
+end;
+
+procedure Numero.SetValor(v: Cardinal);
+begin
+
+end;
+
+function Numero.Size: byte;
+begin
+
+end;
+
+end.

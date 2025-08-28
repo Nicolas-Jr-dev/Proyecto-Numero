@@ -1,0 +1,104 @@
+unit UCNumero;
+
+interface
+uses SysUtils, Math;
+type
+   Numero = Class
+   Private
+     Valor: Cardinal;
+
+   Public
+     function GetValor: Cardinal;
+     function Size: byte;
+     function GetPos(d: byte): byte;
+
+     procedure SetValor(v: Cardinal);
+     procedure DeletePrimero;
+     procedure AddDigit(d: Byte);
+     procedure InsertDigit(p,d: Byte);
+     procedure DeleteDigit(p: Byte);
+     Procedure DeleteDigit2(d: byte);
+     procedure ModDigit(p,d: byte);
+
+   End;
+implementation
+
+{ Numero }
+
+procedure Numero.AddDigit(d: Byte);
+begin
+  Valor:=Valor*10+d;
+end;
+
+procedure Numero.DeleteDigit(p: Byte);
+var k,n1,n2: Cardinal;
+begin
+  k:=trunc(power(10,p-1));
+  n1:=Valor div k div 10;
+  n2:=Valor mod k;
+  Valor:=n1*k+n2;
+end;
+
+procedure Numero.DeleteDigit2(d: byte);
+var k,n1,n2,p: Cardinal;
+
+begin
+  k:=trunc(power(10,getPos(d)-1));
+  n1:=Valor div k div 10;
+  n2:=Valor mod k;
+  Valor:=n1*k+n2;
+end;
+
+procedure Numero.DeletePrimero;
+begin
+  Valor:=Valor div 10;
+end;
+
+function Numero.GetPos(d: byte): byte;
+var r,p: byte;
+    x: cardinal;
+begin
+  x:=valor;
+  p:=0;
+  repeat
+     r:=x mod 10;
+     x:=x div 10;
+     inc(p);
+  until d=r;
+  result:=p;
+end;
+function Numero.GetValor: Cardinal;
+begin
+  result:=Valor;
+end;
+
+procedure Numero.InsertDigit(p, d: Byte);
+Var k,n1,n2: Cardinal;
+begin
+  k:=trunc(power(10,p-1));
+  n1:=Valor div k;
+  n2:=valor mod k;
+  Valor:=(n1*10+d)*k+n2;
+end;
+
+
+procedure Numero.ModDigit(p, d: byte);
+var k,n1,n2: Cardinal;
+begin
+  k:=trunc(power(10,p-1));
+  n1:=Valor div k;
+  n2:=Valor mod k;
+  Valor:=(n1 div 10*10+d)*k+n2;
+end;
+
+procedure Numero.SetValor(v: Cardinal);
+begin
+  valor:=v;
+end;
+
+function Numero.Size: byte;
+begin
+   result:=trunc(log10(valor)+1);
+end;
+
+end.
